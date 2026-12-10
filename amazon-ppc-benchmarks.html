@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Amazon PPC benchmarks by category 2026: median ACOS 31–34%, CPC $1.13–$1.30, CTR and CVR by format. Check if your ACOS is normal and calculate your break-even ACOS.">
+<link rel="icon" href="data:,">
+<title>Amazon PPC Benchmarks by Category 2026–2027 — Real Data | Brandeonix</title>
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"Article",
+ "headline":"Amazon PPC Benchmarks by Category 2026–2027 — Real Data",
+ "description":"Amazon advertising benchmarks 2026: average ACOS by category, CPC, CTR, CVR, TACOS and break-even ACOS guide.",
+ "author":{"@type":"Organization","name":"Brandeonix"},
+ "datePublished":"2026-12-10"
+}
+</script>
+<style>
+:root{
+  --bg:#f7f8fa; --surface:#ffffff; --surface2:#eef1f6; --ink:#101828; --muted:#5b6b82; --line:#dde3ec;
+  --navy:#0f2040; --navy2:#162e5c; --amber:#ff9900; --amber-dark:#cc7a00; --teal:#0e7c6b; --red:#c2410c; --green:#15803d;
+  --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0b1220; --surface:#121c30; --surface2:#1a2742; --ink:#eef2f8; --muted:#a8b4c8; --line:#263453; --navy:#e8eef8; --navy2:#dbe6f7; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family: ui-sans-system, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;background:var(--bg);color:var(--ink);line-height:1.65;padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px))}
+h1,h2,h3{font-family: Georgia, "Times New Roman", serif; line-height:1.15; letter-spacing:-.02em; color:var(--navy); margin:0}
+@media (prefers-color-scheme: dark){ h1,h2,h3{color:#f2f6fd} }
+p{margin:0}
+a{color:#0b5cad; text-decoration:underline; text-underline-offset:3px; font-weight:700}
+button, input, select{font:inherit}
+button, select, input{min-height:44px}
+.progress{position:fixed;top:0;left:0;height:4px;background:var(--amber);width:0%;z-index:50}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.hero{padding:38px 0 10px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--amber-dark)}
+@media (prefers-color-scheme: dark){.kicker{color:var(--amber)}}
+.hero h1{font-size:clamp(36px,6vw,62px);margin-top:12px;max-width:820px}
+.hero .lead{font-size:clamp(17px,2.4vw,20px);color:var(--muted);max-width:760px;margin-top:16px}
+.meta{font-size:13px;color:var(--muted);margin-top:14px}
+.quick{background:var(--navy);color:#fff;border-radius:22px;padding:26px;margin:28px 0;box-shadow:0 18px 40px rgba(15,32,64,.18)}
+@media (prefers-color-scheme: dark){.quick{background:#1a2c52}}
+.quick h2{color:#fff;font-size:24px}
+.quick p{color:#d6deee;margin-top:8px}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+.metric{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:16px}
+.metric b{display:block;font-size:28px;line-height:1;color:#fff}
+.metric span{font-size:13px;color:#cbd6ea}
+.note{font-size:13px;color:#cbd6ea;margin-top:14px}
+.toc{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 6px}
+.toc button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:10px 14px;font-weight:700;cursor:pointer;min-height:44px}
+.toc button:hover{border-color:var(--amber)}
+.grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:20px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card h2{font-size:28px}
+.card h3{font-size:20px;margin-bottom:8px}
+.section{padding:28px 0 6px}
+.section h2{font-size:clamp(26px,4vw,36px);margin-bottom:10px}
+.section .sub{color:var(--muted);max-width:760px}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px}
+.field input,.field select{width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 12px;background:var(--surface);color:var(--ink)}
+.result{background:var(--surface2);border-radius:16px;padding:18px;margin-top:16px}
+.result b{font-size:32px}
+.verdict{margin-top:8px;font-weight:700}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:15px}
+th,td{padding:13px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.badge{display:inline-block;padding:3px 8px;border-radius:999px;font-size:12px;font-weight:800}
+.badge.good{background:#dcfce7;color:#166534}.badge.mid{background:#fef3c7;color:#92400e}.badge.high{background:#fee2e2;color:#991b1b}
+@media (prefers-color-scheme: dark){.badge.good{background:#14532d;color:#bbf7d0}.badge.mid{background:#451a03;color:#fde68a}.badge.high{background:#450a0a;color:#fecaca}}
+.bar-row{display:grid;grid-template-columns:150px 1fr 56px;gap:12px;align-items:center;margin:12px 0;font-size:14px}
+.bar{height:14px;background:var(--surface2);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--amber),#ffb84d);border-radius:999px}
+.steps{display:grid;gap:12px;margin-top:16px}
+.step{border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
+.step button{width:100%;text-align:left;background:none;border:0;padding:18px 20px;cursor:pointer;display:flex;justify-content:space-between;gap:16px;font-weight:800;color:var(--ink);min-height:52px}
+.step .body{padding:0 20px 18px;color:var(--muted);display:none}
+.step.open .body{display:block}
+.faq .body{color:var(--muted)}
+.cta{background:linear-gradient(135deg,#0f2040,#1d3a6e);color:#fff;border-radius:22px;padding:30px;margin:34px 0 10px}
+.cta h2{color:#fff;font-size:30px}
+.cta p{color:#d6deee;margin-top:10px;max-width:680px}
+.cta .links{margin-top:18px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;border-radius:999px;background:var(--amber);color:#111 !important;text-decoration:none}
+.linklight{color:#fff !important}
+.sources{font-size:14px;color:var(--muted)}
+.sources li{margin:6px 0}
+footer{padding:28px 0 40px;color:var(--muted);font-size:13px}
+.callout{border-left:4px solid var(--amber);background:var(--surface);padding:16px 18px;border-radius:0 14px 14px 0;margin-top:16px}
+@media(max-width:760px){
+  .metrics{grid-template-columns:1fr 1fr}
+  .grid2,.calc{grid-template-columns:1fr}
+  .bar-row{grid-template-columns:110px 1fr 48px}
+  table,thead,tbody,tr,th,td{display:block;width:100%}
+  thead{display:none}
+  tr{border:1px solid var(--line);border-radius:14px;padding:10px;margin-bottom:10px;background:var(--surface)}
+  td{border:0;padding:6px 4px}
+  td::before{content:attr(data-l);display:block;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);font-weight:800}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="wrap">
+  <header class="hero">
+    <div class="kicker">Brandeonix • Data Guide • 2026–2027</div>
+    <h1>Amazon PPC Benchmarks by Category 2026–2027 — Real Data</h1>
+    <p class="lead">You searched this for one reason: <strong>“Is my ACOS normal — or am I wasting money?”</strong> This page gives you the answer in 10 seconds, then shows you exactly what to fix if you are above benchmark.</p>
+    <p class="meta">Updated 10 December 2026 • Sources checked 2026 • Ranges shown where sources disagree — no single “magic” number is presented as truth.</p>
+
+    <div class="quick" id="quick">
+      <h2>Quick answer — what is a good ACOS on Amazon in 2026?</h2>
+      <p>For most categories, a healthy Sponsored Products account sits around the cross-category median. If you are far above it, the problem is usually listing conversion first, wasted search terms second — not just bids.</p>
+      <div class="metrics">
+        <div class="metric"><b>31–34%</b><span>Median ACOS<br>Cross-category, 2026</span></div>
+        <div class="metric"><b>$1.13–$1.30</b><span>Median CPC<br>Sponsored Products</span></div>
+        <div class="metric"><b>0.56%</b><span>Median CTR<br>Autron 2026</span></div>
+        <div class="metric"><b>10.5%</b><span>Median CVR<br>Autron 2026</span></div>
+      </div>
+      <p class="note">Category range in the same data: Food &amp; Grocery around <strong>23% ACOS</strong> at the low end, Clothing around <strong>57%</strong> at the high end. Top-quartile accounts are below <strong>23.5% ACOS</strong> (GrowithAmazon, 89 accounts, Aug 2026).</p>
+    </div>
+
+    <nav class="toc" aria-label="On this page">
+      <button data-go="calculator">🧮 Break-even Calculator</button>
+      <button data-go="benchmarks">📊 Benchmark Table</button>
+      <button data-go="good-acos">✅ What is Good ACOS?</button>
+      <button data-go="tacos">ACOS vs TACOS</button>
+      <button data-go="fixes">🔧 Above Benchmark? 5 Fixes</button>
+      <button data-go="faq">FAQ</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- CALCULATOR -->
+    <section class="section" id="calculator">
+      <h2>1. Calculate your break-even ACOS first</h2>
+      <p class="sub">Benchmarks tell you what is <em>normal</em>. Break-even ACOS tells you what is <em>profitable for you</em>. After the 15 January 2026 FBA rise of +$0.08 per unit, old break-even targets dropped by about 1.5–3 points for many sellers (ClearAds) — so recalculate before you judge your campaigns.</p>
+      <div class="card">
+        <h3>Break-even ACOS calculator</h3>
+        <p style="color:var(--muted);margin-top:6px">Formula: (Selling price − all costs before ads) ÷ Selling price × 100. If your ACOS is above this, ads lose money on that order before overheads.</p>
+        <div class="calc">
+          <div class="field"><label for="price">Selling price ($)</label><input id="price" type="number" min="0" step="0.01" value="29.99"></div>
+          <div class="field"><label for="product">Product + inbound shipping ($)</label><input id="product" type="number" min="0" step="0.01" value="7.50"></div>
+          <div class="field"><label for="fees">Amazon fees — referral + FBA ($)</label><input id="fees" type="number" min="0" step="0.01" value="8.20"></div>
+          <div class="field"><label for="other">Other per-unit costs ($)</label><input id="other" type="number" min="0" step="0.01" value="1.00"></div>
+          <div class="field"><label for="youracos">Your current ACOS (%)</label><input id="youracos" type="number" min="0" step="0.1" value="38"></div>
+          <div class="field"><label for="cat">Compare against</label>
+            <select id="cat">
+              <option value="32">Cross-category median (~32%)</option>
+              <option value="23">Food &amp; Grocery (~23%)</option>
+              <option value="57">Clothing (~57%)</option>
+              <option value="23.5">Top quartile (&lt;23.5%)</option>
+            </select>
+          </div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div>Your break-even ACOS is <b id="beOut">44.3%</b></div>
+          <div>Margin before ads: <span id="marginOut">$13.29 per unit</span> • Target ACOS for ~10 pts profit buffer: <strong id="targetOut">34.3%</strong></div>
+          <p class="verdict" id="verdictOut"></p>
+        </div>
+        <div class="callout"><strong>How to use this:</strong> Launch campaigns can run above break-even for ranking — but only with a planned end date. Mature ASINs should aim below break-even, ideally near or below the category median.</div>
+      </div>
+    </section>
+
+    <!-- BENCHMARKS -->
+    <section class="section" id="benchmarks">
+      <h2>2. Amazon advertising benchmarks 2026 — by source</h2>
+      <p class="sub">Benchmarks differ by source, sample and date. That is normal — Amazon Ads, Sponsored Products, Sponsored Brands and Sponsored Display do not perform the same in every category. Use the range, not one headline.</p>
+
+      <div class="card">
+        <h3>ACOS comparison — visual</h3>
+        <div style="margin-top:14px">
+          <div class="bar-row"><span>Food &amp; Grocery</span><div class="bar"><i style="width:40%"></i></div><b>23%</b></div>
+          <div class="bar-row"><span>Top quartile</span><div class="bar"><i style="width:41%"></i></div><b>23.5%</b></div>
+          <div class="bar-row"><span>GrowithAmazon median</span><div class="bar"><i style="width:55%"></i></div><b>31.4%</b></div>
+          <div class="bar-row"><span>Sequence healthy</span><div class="bar"><i style="width:56%"></i></div><b>~32%</b></div>
+          <div class="bar-row"><span>Autron median</span><div class="bar"><i style="width:60%"></i></div><b>34%</b></div>
+          <div class="bar-row"><span>Clothing</span><div class="bar"><i style="width:100%"></i></div><b>57%</b></div>
+        </div>
+        <p style="font-size:13px;color:var(--muted)">Bars use Clothing 57% as the scale end. Category medians are from Autron 2026; top-quartile and median from GrowithAmazon.</p>
+      </div>
+
+      <div class="card" style="margin-top:16px">
+        <h3>Average ACOS by category &amp; overall benchmarks</h3>
+        <table>
+          <thead><tr><th>Benchmark</th><th>ACOS</th><th>CPC</th><th>What it means</th></tr></thead>
+          <tbody>
+            <tr><td data-l="Benchmark"><strong>Cross-category median — Autron (2026)</strong></td><td data-l="ACOS">34%</td><td data-l="CPC">$1.13</td><td data-l="Meaning">CTR 0.56%, CVR 10.5%. Widest category split in this set.</td></tr>
+            <tr><td data-l="Benchmark"><strong>Cross-category median — GrowithAmazon (89 accounts, Aug 2026)</strong></td><td data-l="ACOS">31.4%</td><td data-l="CPC">$1.30</td><td data-l="Meaning">Top quartile below 23.5%. Median TACOS 12.1% in same study.</td></tr>
+            <tr><td data-l="Benchmark"><strong>Healthy range — Sequence Commerce (2026)</strong></td><td data-l="ACOS">~32%</td><td data-l="CPC">$1.18–$1.22</td><td data-l="Meaning">TACOS 10–15% presented as healthy range.</td></tr>
+            <tr><td data-l="Benchmark"><strong>Cluster — Sortlist (Nov 2026)</strong></td><td data-l="ACOS">29–33%</td><td data-l="CPC">SP $0.85–$1.30</td><td data-l="Meaning">Sponsored Brands CPC $1.10–$2.50; competitive keywords can exceed $3.</td></tr>
+            <tr><td data-l="Benchmark"><strong>Food &amp; Grocery — category low (Autron)</strong></td><td data-l="ACOS"><span class="badge good">~23% — Low</span></td><td data-l="CPC">—</td><td data-l="Meaning">Repeat purchase and lower ticket competition keep ACOS lower.</td></tr>
+            <tr><td data-l="Benchmark"><strong>Clothing — category high (Autron)</strong></td><td data-l="ACOS"><span class="badge high">~57% — High</span></td><td data-l="CPC">—</td><td data-l="Meaning">High competition and return pressure push ACOS far above median.</td></tr>
+            <tr><td data-l="Benchmark"><strong>Good range — Fatten Media (Oct 2026)</strong></td><td data-l="ACOS">28–32%</td><td data-l="CPC">—</td><td data-l="Meaning">TACOS sweet spot quoted as 7–11%.</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:13px;color:var(--muted);margin-top:12px">Note: sources do not publish one identical full category-by-category table, so values are shown only where a source confirms them — Food &amp; Grocery around 23% and Clothing around 57%.</p>
+      </div>
+
+      <div class="grid2" style="margin-top:16px">
+        <div class="card">
+          <h3>By ad format — cost matters</h3>
+          <table>
+            <thead><tr><th>Format</th><th>CPC in sources</th></tr></thead>
+            <tbody>
+              <tr><td data-l="Format">Sponsored Products</td><td data-l="CPC">$0.85–$1.30 (Sortlist)</td></tr>
+              <tr><td data-l="Format">Sponsored Brands</td><td data-l="CPC">$1.10–$2.50 (Sortlist)</td></tr>
+              <tr><td data-l="Format">Sponsored Brands Video</td><td data-l="CPC">$0.70–$0.80 in agency data; $0.74 vs $1.19 for Sponsored Products in Clearsight Q1 2026 (142 accounts, 38% cheaper)</td></tr>
+            </tbody>
+          </table>
+          <p style="color:var(--muted);margin-top:10px;font-size:14px">Video can be cheaper per click, but judge it on cost per purchase and ACOS — not CPC alone. One 2026 book-niche study showed video ACOS worsening, so test by category.</p>
+        </div>
+        <div class="card">
+          <h3>What changed in 2026?</h3>
+          <ul style="margin:10px 0 0;padding-left:18px;color:var(--muted)">
+            <li><strong style="color:var(--ink)">CPCs up 8–15% year on year</strong> in the benchmark sources (ClearAds cites 10–20% in its sample — treat as a range).</li>
+            <li><strong style="color:var(--ink)">18 May 2026:</strong> Amazon made competitive benchmarks generally available in 18 markets — check Seller Central / Ads Console against your own category.</li>
+            <li><strong style="color:var(--ink)">15 Jan 2026:</strong> FBA fee rise changed break-even maths even when PPC did not change.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOOD ACOS -->
+    <section class="section" id="good-acos">
+      <h2>3. What is a good ACOS? It depends on stage</h2>
+      <p class="sub">The same 38% ACOS can be smart for a launch and wasteful for a mature hero ASIN. Use stage + break-even together.</p>
+      <div class="grid2">
+        <div class="card"><h3>🚀 Launch (0–90 days)</h3><p style="color:var(--muted);margin-top:8px">Goal is rank and reviews, not immediate profit. Running near or briefly above break-even can be planned — if keyword targets are tight and the listing converts. Unplanned high ACOS with low CVR is a listing problem.</p></div>
+        <div class="card"><h3>📈 Growth</h3><p style="color:var(--muted);margin-top:8px">Aim to move toward the category median (31–34% cross-category) while TACOS stays controlled. Scale only search terms with proven conversion.</p></div>
+        <div class="card"><h3>🏆 Mature / hero ASIN</h3><p style="color:var(--muted);margin-top:8px">Aim below median, toward top-quartile (&lt;23.5%) where margin allows. Defend brand terms cheaply, push Sponsored Brands Video and Amazon Marketing Cloud audiences for efficiency.</p></div>
+        <div class="card"><h3>Rule of thumb</h3><p style="color:var(--muted);margin-top:8px"><strong style="color:var(--ink)">ACOS &lt; break-even = profitable on ad orders.</strong><br>ACOS near median = normal for category.<br>ACOS well above both = fix listing, targeting and placements before raising budget.</p></div>
+      </div>
+    </section>
+
+    <!-- TACOS -->
+    <section class="section" id="tacos">
+      <h2>4. ACOS vs TACOS — don’t judge PPC alone</h2>
+      <p class="sub">ACOS = ad spend ÷ ad sales. TACOS = ad spend ÷ <em>total</em> sales. TACOS shows whether ads are building organic sales or just buying every order.</p>
+      <div class="card">
+        <table>
+          <thead><tr><th>Pattern</th><th>What it usually means</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr><td data-l="Pattern">ACOS flat, TACOS falling</td><td data-l="Meaning">Organic is growing — ads are working as a flywheel.</td><td data-l="Action">Keep scaling proven terms.</td></tr>
+            <tr><td data-l="Pattern">ACOS flat, TACOS rising</td><td data-l="Meaning">You are buying a bigger share of sales; organic may be slipping.</td><td data-l="Action">Check rank, listing and price.</td></tr>
+            <tr><td data-l="Pattern">ACOS high, TACOS high</td><td data-l="Meaning">Ads are expensive and not building the business.</td><td data-l="Action">Cut waste, fix CVR first.</td></tr>
+            <tr><td data-l="Pattern">ACOS low, TACOS low</td><td data-l="Meaning">Efficient and healthy — protect and test expansion.</td><td data-l="Action">Test SB Video, DSP / AMC audiences carefully.</td></tr>
+          </tbody>
+        </table>
+        <p style="margin-top:12px;color:var(--muted)"><strong style="color:var(--ink)">TACOS benchmarks in sources:</strong> median 12.1% (GrowithAmazon, 51 sellers in report summary), 10–15% (Sequence), sweet spot 7–11% (Fatten Media). Only Helium 10, Teikametrics and DataHawk were noted as reporting TACOS natively (AmzFinder, checked Aug 2026) — most sellers calculate it manually.</p>
+      </div>
+    </section>
+
+    <!-- FIXES -->
+    <section class="section" id="fixes">
+      <h2>5. Above benchmark? Fix in this order</h2>
+      <p class="sub">Don’t start by cutting all bids. That hides the real problem. Work in this order — tap each step.</p>
+      <div class="steps" id="fixSteps">
+        <div class="step open"><button>1 — Fix the listing before the ads <span>＋</span></button><div class="body">If CVR is below the 10.5% median, cheaper clicks won’t save you. Check main image CTR, price vs competitors, reviews, A+ Content and whether the title answers the search intent. PPC sends traffic; the listing converts it.</div></div>
+        <div class="step"><button>2 — Cut wasted search terms <span>＋</span></button><div class="body">Pull 30–60 days of search term data. Negate or isolate terms with spend and no orders, move winners to exact match, and separate branded, category and competitor terms so you can judge each fairly.</div></div>
+        <div class="step"><button>3 — Rebalance placements &amp; bids <span>＋</span></button><div class="body">Top of Search usually converts best but costs most. Compare placement ACOS separately — don’t let one placement hide waste in another. Lower bids gradually on proven losers, not across the whole account.</div></div>
+        <div class="step"><button>4 — Test cheaper formats <span>＋</span></button><div class="body">Test Sponsored Brands Video on your best keywords — agency data put it at $0.70–$0.80 CPC vs $1.19 for Sponsored Products on the same keywords. Judge on ACOS and total sales after 2–3 weeks, not day-one CPC.</div></div>
+        <div class="step"><button>5 — Reset target by break-even, not by hope <span>＋</span></button><div class="body">Set a target ACOS per ASIN from its break-even (calculator above), a timeline for launch ASINs, and a TACOS ceiling for the account. Review weekly. If a campaign cannot hit target after listing + term fixes, pause and rethink the offer.</div></div>
+      </div>
+      <div class="callout"><strong>What to optimise in 2026:</strong> Modern Amazon Ads optimisation now touches Sponsored Products, Sponsored Brands, Sponsored Display, Amazon DSP, Amazon Marketing Cloud (AMC), and Alexa for Shopping / Rufus-era search behaviour. Benchmarks are the starting point — profit, TACOS and organic rank are the decision.</div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <h2>Frequently asked questions</h2>
+      <div class="steps" id="faqSteps">
+        <div class="step open"><button>What is a good ACOS on Amazon in 2026? <span>＋</span></button><div class="body">Around 28–34% is the cross-category range most 2026 sources cluster in, with medians at 31.4% (GrowithAmazon), ~32% (Sequence) and 34% (Autron). Top-quartile accounts are below 23.5%. Your real target must be below your break-even ACOS.</div></div>
+        <div class="step"><button>What is the average ACOS by category? <span>＋</span></button><div class="body">In Autron’s 2026 category data, Food &amp; Grocery is around 23% and Clothing around 57% — the widest confirmed split in the sources used here. Other categories fall between, but sources do not agree on one identical table, so check Amazon’s own competitive benchmarks in Ads Console for your exact category.</div></div>
+        <div class="step"><button>What is a good CPC for Amazon PPC? <span>＋</span></button><div class="body">Median Sponsored Products CPC is $1.13–$1.30 across the 2026 sources. Sortlist puts Sponsored Products at $0.85–$1.30 and Sponsored Brands at $1.10–$2.50, with competitive keywords above $3.</div></div>
+        <div class="step"><button>ACOS or TACOS — which should I watch? <span>＋</span></button><div class="body">Both. ACOS judges ad efficiency; TACOS (median ~12.1%, healthy range roughly 7–15% depending on source) judges whether ads are growing total, organic-inclusive sales profitably.</div></div>
+        <div class="step"><button>Why did my ACOS suddenly get worse in 2026? <span>＋</span></button><div class="body">Common causes in the sources: CPC inflation (8–15% YoY cited), the 15 Jan 2026 FBA rise lowering your break-even by 1.5–3 points, falling listing CVR, or broader targeting. Recalculate break-even first, then check search terms and CVR.</div></div>
+      </div>
+    </section>
+
+    <!-- SOURCES -->
+    <section class="section">
+      <h2>Sources &amp; method</h2>
+      <p class="sub">Every number above is from a named source below. Where sources disagreed, a range is shown. No search volume is quoted.</p>
+      <div class="card sources">
+        <ul style="margin:0;padding-left:18px">
+          <li><strong>Autron</strong> — Amazon PPC Benchmarks by Category 2026 (updated 29 June 2026): median 34% ACOS, $1.13 CPC, 0.56% CTR, 10.5% CVR; Food 23% to Clothing 57%.</li>
+          <li><strong>GrowithAmazon</strong> — PPC Guide 2026 (Aug 2026, 89 accounts): median 31.4% ACOS, $1.30 CPC, top quartile &lt;23.5%, median TACOS 12.1%.</li>
+          <li><strong>Sortlist</strong> — Cost to Advertise on Amazon (19 Nov 2026): SP CPC $0.85–$1.30, SB $1.10–$2.50, ACOS 29–33% cluster.</li>
+          <li><strong>Sequence Commerce</strong> — Amazon Advertising Benchmarks 2026: ~32% ACOS, $1.18–$1.22 CPC, TACOS 10–15%.</li>
+          <li><strong>ClearAds</strong> — Jan 2026 FBA rise and break-even impact: +$0.08/unit, targets down 1.5–3 points.</li>
+          <li><strong>Fatten Media</strong> — What is a Good ACOS (9 Oct 2026): 28–32% benchmark, TACOS sweet spot 7–11%.</li>
+          <li><strong>Clearsight / Skale Strategy</strong> — Sponsored Brands Video Q1 2026: SBV $0.74 vs SP $1.19 median CPC, 142 accounts.</li>
+          <li><strong>AmzFinder</strong> — TACOS tools (21 Aug 2026): Helium 10, Teikametrics, DataHawk report TACOS natively.</li>
+        </ul>
+        <p style="margin-top:12px">These benchmarks are from the third-party sources listed above; no Brandeonix client data is included.</p>
+      </div>
+    </section>
+
+    <section class="cta">
+      <h2>Your ACOS above benchmark? Get it checked properly.</h2>
+      <p>Benchmarks show you where you stand. A proper audit shows you why — which search terms waste spend, which listings kill conversion, and what target ACOS each ASIN should actually run at.</p>
+      <p style="margin-top:12px">Brandeonix is an <a class="linklight" href="https://brandeonix.com/">Amazon Marketing Agency</a> that works on PPC, listing SEO and growth for real brands.</p>
+      <div class="links">
+        <a class="btn" href="https://brandeonix.com/get-started/">Free PPC Audit</a>
+        <span style="color:#cbd6ea;font-size:14px">Get a free PPC audit: click above, tell us your category and current ACOS, and we’ll benchmark it against the 2026 data.</span>
+      </div>
+    </section>
+
+    <footer>
+      Benchmarks are third-party ranges, not guarantees of performance.
+    </footer>
+  </main>
+</div>
+
+<script>
+(function(){
+  // progress
+  var bar=document.getElementById('progress');
+  function onScroll(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max*100):0)+'%';}
+  document.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  // toc buttons (no extra links)
+  document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){var el=document.getElementById(b.getAttribute('data-go'));if(el)el.scrollIntoView({behavior:'smooth',block:'start'});});});
+  // accordions
+  document.querySelectorAll('.step button').forEach(function(btn){btn.addEventListener('click',function(){var s=btn.parentElement;s.classList.toggle('open');});});
+  // calculator
+  function num(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)?0:v;}
+  function calc(){
+    var price=num('price'), costs=num('product')+num('fees')+num('other');
+    var margin=price-costs; var be=price>0?(margin/price*100):0;
+    var target=Math.max(be-10,0); var your=num('youracos'); var bench=parseFloat(document.getElementById('cat').value);
+    document.getElementById('beOut').textContent=be.toFixed(1)+'%';
+    document.getElementById('marginOut').textContent='$'+margin.toFixed(2)+' per unit';
+    document.getElementById('targetOut').textContent=target.toFixed(1)+'%';
+    var v=document.getElementById('verdictOut');
+    if(your>be){v.textContent='⚠️ Your ACOS ('+your+'%) is ABOVE break-even ('+be.toFixed(1)+'%) — ads lose money on ad orders. Fix listing CVR and wasted terms first.'; v.style.color='#c2410c';}
+    else if(your>bench){v.textContent='Your ACOS ('+your+'%) is profitable vs break-even, but above the selected benchmark ('+bench+'%). There is room to improve.'; v.style.color='#92400e';}
+    else {v.textContent='✅ Your ACOS ('+your+'%) is below break-even and at/below the selected benchmark ('+bench+'%). This is a healthy position — protect it and test scaling.'; v.style.color='#15803d';}
+  }
+  ['price','product','fees','other','youracos','cat'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);document.getElementById(id).addEventListener('change',calc);});
+  calc();
+})();
+</script>
+</body>
+</html>
